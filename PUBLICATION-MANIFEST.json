@@ -1,0 +1,92 @@
+{
+  "schema": "agent-union/publication/v2",
+  "repository": "agent-union",
+  "scope": "public documentation, examples and approved assets; application source excluded",
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "bytes": 520,
+      "sha256": "d50944f4fbb40eccdb5f70873647fbebb11afc2bb460483dd188083c715f9dbb"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "01b2d8a168efe3206f49071e59c3b7213cad5a5122ed6acabc7877a1b0f3cc25"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 298,
+      "sha256": "25d6eceeaff286b7493cb29a7aa359a209492a2cc5490334b96fdb63956be900"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1060,
+      "sha256": "66843395ebea9e8e0dcbc34b2759d08847526425d6bb041ab1f6167c5a6b8337"
+    },
+    {
+      "path": "docs/access.md",
+      "bytes": 1230,
+      "sha256": "6eabc35ffe04e6f7d05ab70c8e38d3a20cb0ac0f43a6a6b2f3d766bb6e960e8c"
+    },
+    {
+      "path": "docs/creator-guide.md",
+      "bytes": 1603,
+      "sha256": "0078f881333fc7d9cdb39bf97d822f12fbed2145bea473a1a78d376b09dc59a2"
+    },
+    {
+      "path": "docs/overview.md",
+      "bytes": 1536,
+      "sha256": "3b204bb4b7f1da8af4715abaa244909f1cc44f2cee39239ecfe45503ddebd56c"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "bytes": 2005,
+      "sha256": "5ae66bcb0338fdde1187ff5d01733d2d07c4027bd1e6f4418f12aef05fb5066f"
+    },
+    {
+      "path": "docs/status.md",
+      "bytes": 1754,
+      "sha256": "5538b03f1e87488570f5e298ceebd0e1fcd40e45d9132ac404fb3d01cc33b142"
+    },
+    {
+      "path": "docs/tools-and-models.md",
+      "bytes": 1245,
+      "sha256": "c0f6fad1bf1e7fd95bb42779f9effbc9a674946c7e2f2e07e5d2131d97566f08"
+    },
+    {
+      "path": "docs/workspaces.md",
+      "bytes": 1807,
+      "sha256": "c42a514dbf1adc637f1fa715061ac0f2368a7a8eea214cbd3ec22407108813c6"
+    },
+    {
+      "path": "images/marketplace.png",
+      "bytes": 211091,
+      "sha256": "a54b9c1d1a5d1559c4d26ad2c1e9d0fdfabc2feb41c3b617b678664bd6b24cb5"
+    },
+    {
+      "path": "images/workspace.png",
+      "bytes": 203267,
+      "sha256": "0d3c38400f5890b60c2aeb8e0bf555ff090e1a1dd2972d9dfb22781b85764cb8"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 369,
+      "sha256": "42b721ac4403a101dc550bd3fce46d4576f49ccb009d4963af163cbb1fcf1e9d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2548,
+      "sha256": "09eaf2919f3b544d500f8f78d23103a020387f161dbfd2557d0a3d44f1f8585e"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 532,
+      "sha256": "c0109d945854e276b16e23dfbe49fb462b4221116acf083b4e1e6abf72814507"
+    },
+    {
+      "path": "tools/checks.py",
+      "bytes": 4382,
+      "sha256": "1803365b5decc36a9bb0d01231a1d762c3772ca6e5b9a0bf33fe88d03c0c81bb"
+    }
+  ]
+}
