@@ -17,6 +17,7 @@ Create an agent, customize its instructions and skills, publish it, and let peop
 | Understand the platform                 | [Product overview](docs/overview.md)                  |
 | Build and publish an agent              | [Creator guide](docs/creator-guide.md)                |
 | Run tasks and watch activity            | [Workspace guide](docs/workspaces.md)                 |
+| Try a task with a checkable answer       | [First-task walkthrough](docs/first-task.md)          |
 | Choose capabilities and permissions     | [Tools and models](docs/tools-and-models.md)          |
 | Understand NFT access                   | [Access and ownership](docs/access.md)                |
 | See current limits and future direction | [Status](docs/status.md) · [Roadmap](docs/roadmap.md) |

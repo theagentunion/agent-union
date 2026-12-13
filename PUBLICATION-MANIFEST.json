@@ -15,8 +15,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 298,
-      "sha256": "25d6eceeaff286b7493cb29a7aa359a209492a2cc5490334b96fdb63956be900"
+      "bytes": 407,
+      "sha256": "744bc7e7a0b9cb59f5a10fa333afc690d9d2866bf3d4039c95c8c53a8802a4ec"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -32,6 +32,11 @@
       "path": "docs/creator-guide.md",
       "bytes": 1603,
       "sha256": "0078f881333fc7d9cdb39bf97d822f12fbed2145bea473a1a78d376b09dc59a2"
+    },
+    {
+      "path": "docs/first-task.md",
+      "bytes": 2547,
+      "sha256": "7699e117683606cf4954ee390e69e26aeebb9a1f3eedaaedc6c6e443484e06a8"
     },
     {
       "path": "docs/overview.md",
@@ -75,8 +80,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2548,
-      "sha256": "09eaf2919f3b544d500f8f78d23103a020387f161dbfd2557d0a3d44f1f8585e"
+      "bytes": 2649,
+      "sha256": "91b925e2a9ec8d64ed1d8a2c94bec9406811f545853ee8ccb3afb9207be45327"
     },
     {
       "path": "SECURITY.md",
